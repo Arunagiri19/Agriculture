@@ -2,11 +2,11 @@ import { useState, useEffect } from 'react';
 
 function App() {
     const products = [
-        { id: 1, name: 'கோவக்காய்', image: 'https://images.pexels.com/photos/1359326/pexels-photo-1359326.jpeg?auto=compress&cs=tinysrgb&w=400' },
-        { id: 2, name: 'புடலங்காய்', image: 'https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=400' },
-        { id: 3, name: 'வேர்கடலை', image: 'https://images.pexels.com/photos/1295572/pexels-photo-1295572.jpeg?auto=compress&cs=tinysrgb&w=400' },
-        { id: 4, name: 'பாகற்காய்', image: 'https://images.pexels.com/photos/1414651/pexels-photo-1414651.jpeg?auto=compress&cs=tinysrgb&w=400' },
-        { id: 5, name: 'சுரைக்காய்', image: 'https://images.pexels.com/photos/1656663/pexels-photo-1656663.jpeg?auto=compress&cs=tinysrgb&w=400' }
+        { id: 1, name: 'கோவக்காய்', image: '/images/Ivy-Gourd-1.webp' },
+        { id: 2, name: 'புடலங்காய்', image: '/images/snakegourdseeds.webp' },
+        { id: 3, name: 'வேர்கடலை', image:  '/images/groundnut.jpg'},
+        { id: 4, name: 'பாகற்காய்', image:'/images/bitter.webp' },
+        { id: 5, name: 'சுரைக்காய்', image:'/images/bottle-gourd-3.webp'}
     ];
 
     const [activeTab, setActiveTab] = useState('harvest');
