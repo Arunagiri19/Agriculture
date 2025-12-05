@@ -12,8 +12,8 @@ function App() {
     const [activeTab, setActiveTab] = useState('harvest');
     const [selectedMonth, setSelectedMonth] = useState(new Date().toISOString().slice(0, 7));
     const [selectedProduct, setSelectedProduct] = useState(null);
-    const [harvestData, setHarvestData] = useState({
-        kg: '',
+    const [harvestData,  setHarvestData] = useState({
+        kg: '', 
         rate: '',
         commission: '',
         date: new Date().toISOString().split('T')[0]
